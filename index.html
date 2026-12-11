@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Pradeep K S | Aspiring Software Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Sri Pradeep K S, B.Tech Computer Science and Business Systems student at Thiagarajar College of Engineering. Aspiring Software Developer skilled in Java, C++, SQL, Data Structures, OOPS, and Full Stack Web Development."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- Font Awesome 6 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </div>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="site-header sticky-top" id="siteHeader">
+    <nav class="navbar navbar-expand-xl container-xxl px-3 px-md-4" aria-label="Primary Navigation">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <span class="brand-mark" aria-hidden="true">SP</span>
+        <span class="brand-text">Sri Pradeep K S</span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-xl-3">
+        <button
+          type="button"
+          class="theme-toggle-btn"
+          id="themeToggle"
+          aria-label="Toggle dark and light theme"
+          title="Switch theme"
+        >
+          <i class="bi bi-sun-fill theme-icon-sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars-fill theme-icon-moon" aria-hidden="true"></i>
+        </button>
+
+        <button
+          class="navbar-toggler custom-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarContent"
+          aria-controls="navbarContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-xl-2" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-xl-0 align-items-xl-center gap-xl-1" id="mainNavLinks">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+      <div class="container-xxl px-3 px-md-4">
+        <div class="row align-items-center gy-5">
+          <!-- Left Column -->
+          <div class="col-lg-7 hero-content">
+            <div class="hero-location-pill reveal-on-load">
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+              <span>Madurai, Tamil Nadu, India</span>
+            </div>
+
+            <p class="hero-greeting reveal-on-load">Hello, I'm</p>
+            <h1 class="hero-title reveal-on-load">Sri Pradeep K S</h1>
+            <p class="hero-subtitle reveal-on-load">
+              Computer Science &amp; Business Systems Student <span class="divider-pipe">|</span> Aspiring Software Developer
+            </p>
+
+            <div class="typing-line reveal-on-load" aria-live="polite">
+              <span class="typing-prefix">&gt;_</span>
+              <span id="typedRole" class="typed-role">Software Developer</span>
+              <span class="typed-cursor" aria-hidden="true">|</span>
+            </div>
+
+            <p class="hero-intro reveal-on-load">
+              B.Tech Computer Science and Business Systems student at Thiagarajar College of Engineering, focused on software development, problem-solving, data structures, and object-oriented programming.
+            </p>
+
+            <div class="hero-actions d-flex flex-wrap gap-3 reveal-on-load">
+              <a href="#projects" class="btn btn-primary-gradient">
+                <span>View My Projects</span>
+                <i class="bi bi-arrow-right-short ms-1" aria-hidden="true"></i>
+              </a>
+              <a
+                href="assets/resume.pdf"
+                download="resume.pdf"
+                class="btn btn-outline-glass"
+                id="downloadResumeBtn"
+              >
+                <i class="bi bi-download me-2" aria-hidden="true"></i>
+                <span>Download Resume</span>
+              </a>
+            </div>
+
+            <div class="hero-socials d-flex flex-wrap align-items-center gap-3 mt-4 reveal-on-load">
+              <a
+                href="https://github.com/sripradeep-450"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip"
+                aria-label="GitHub Profile"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://linkedin.com/in/sri-pradeep-k-s-3264b0388"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip"
+                aria-label="LinkedIn Profile"
+              >
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a
+                href="mailto:sripradeep48xk@gmail.com"
+                class="social-chip"
+                aria-label="Send Email"
+              >
+                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                <span>sripradeep48xk@gmail.com</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="col-lg-5 d-flex justify-content-center">
+            <div class="hero-visual-wrapper reveal-on-load">
+              <div class="animated-gradient-ring" aria-hidden="true"></div>
+              <div class="orbit-ring-dashed" aria-hidden="true"></div>
+
+              <div class="profile-frame">
+                <img
+                  src="assets/profile-placeholder.svg"
+                  alt="Sri Pradeep K S profile placeholder"
+                  class="profile-image"
+                  width="320"
+                  height="320"
+                />
+              </div>
+
+              <!-- Floating Technology Icons -->
+              <div class="floating-tech-icon tech-java" title="Java" aria-label="Java">
+                <i class="fa-brands fa-java" aria-hidden="true"></i>
+              </div>
+              <div class="floating-tech-icon tech-cpp" title="C++" aria-label="C++">
+                <span class="cpp-glyph">C++</span>
+              </div>
+              <div class="floating-tech-icon tech-html" title="HTML5" aria-label="HTML5">
+                <i class="fa-brands fa-html5" aria-hidden="true"></i>
+              </div>
+              <div class="floating-tech-icon tech-css" title="CSS3" aria-label="CSS3">
+                <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+              </div>
+              <div class="floating-tech-icon tech-js" title="JavaScript" aria-label="JavaScript">
+                <i class="fa-brands fa-js" aria-hidden="true"></i>
+              </div>
+              <div class="floating-tech-icon tech-git" title="Git" aria-label="Git">
+                <i class="fa-brands fa-git-alt" aria-hidden="true"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-pad section-alt">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="section-header reveal">
+          <span class="section-kicker">Profile Overview</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7 reveal">
+            <div class="glass-card h-100 p-4 p-md-5 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="card-heading mb-3">Engineering Fundamentals &amp; Practical Software Development</h3>
+                <p class="body-copy mb-3">
+                  I am a B.Tech Computer Science and Business Systems student at <strong>Thiagarajar College of Engineering</strong> (2024–2028) with a CGPA of <strong>8.85/10</strong>, based in Madurai, Tamil Nadu.
+                </p>
+                <p class="body-copy mb-3">
+                  My core academic and technical interests center on <strong>software development</strong>, algorithmic <strong>problem-solving</strong>, <strong>data structures</strong>, and <strong>object-oriented programming</strong>. I enjoy translating real-world requirements into clean, maintainable applications across Java, C++, SQL, and full-stack web technologies.
+                </p>
+                <p class="body-copy mb-0">
+                  From applying design patterns in Java console applications to building collaborative hackathon solutions and full-stack event management workflows, I focus on writing structured code and continuously strengthening my engineering craft.
+                </p>
+              </div>
+
+              <div class="about-highlights mt-4 pt-3 d-flex flex-wrap gap-3">
+                <span class="meta-pill"><i class="bi bi-code-slash me-1" aria-hidden="true"></i>DSA &amp; OOPS Focus</span>
+                <span class="meta-pill"><i class="bi bi-layers me-1" aria-hidden="true"></i>Full Stack Exposure</span>
+                <span class="meta-pill"><i class="bi bi-trophy me-1" aria-hidden="true"></i>State-Level Athlete</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 reveal">
+            <div class="stats-grid h-100">
+              <div class="stat-card glass-card">
+                <div class="stat-icon"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i></div>
+                <div class="stat-value">8.85 <span class="stat-unit">/10</span></div>
+                <div class="stat-label">CGPA</div>
+                <p class="stat-subtext">B.Tech CSBS at TCE</p>
+              </div>
+
+              <div class="stat-card glass-card">
+                <div class="stat-icon"><i class="bi bi-folder2-open" aria-hidden="true"></i></div>
+                <div class="stat-value">2+</div>
+                <div class="stat-label">Projects</div>
+                <p class="stat-subtext">Java OOPS &amp; Flutter/Node</p>
+              </div>
+
+              <div class="stat-card glass-card">
+                <div class="stat-icon"><i class="bi bi-award-fill" aria-hidden="true"></i></div>
+                <div class="stat-value">3</div>
+                <div class="stat-label">Hackathon &amp; Sports Achievements</div>
+                <p class="stat-subtext">SDAT, GDG &amp; ASME</p>
+              </div>
+
+              <div class="stat-card glass-card">
+                <div class="stat-icon"><i class="bi bi-briefcase-fill" aria-hidden="true"></i></div>
+                <div class="stat-value">1</div>
+                <div class="stat-label">Internship</div>
+                <p class="stat-subtext">TARCIN ROBOTIC LLP</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-pad">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="section-header reveal">
+          <span class="section-kicker">Academic Journey</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline-wrapper reveal">
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="bi bi-mortarboard-fill"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <div>
+                  <h3 class="timeline-institution">Thiagarajar College of Engineering</h3>
+                  <p class="timeline-degree mb-0">B.Tech – Computer Science and Business Systems</p>
+                </div>
+                <span class="date-badge">2024–2028</span>
+              </div>
+              <div class="timeline-score-row mt-3">
+                <span class="score-pill">
+                  <i class="bi bi-stars me-1" aria-hidden="true"></i>CGPA: 8.85/10
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="bi bi-book-fill"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <div>
+                  <h3 class="timeline-institution">St. Mary's Higher Secondary School</h3>
+                  <p class="timeline-degree mb-0">Higher Secondary Certificate (HSC)</p>
+                </div>
+                <span class="date-badge">2023–2024</span>
+              </div>
+              <div class="timeline-score-row mt-3">
+                <span class="score-pill">
+                  <i class="bi bi-check-circle-fill me-1" aria-hidden="true"></i>HSC: 90.66%
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="bi bi-journal-bookmark-fill"></i>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <div>
+                  <h3 class="timeline-institution">St. Mary's Higher Secondary School</h3>
+                  <p class="timeline-degree mb-0">Secondary School Leaving Certificate (SSLC)</p>
+                </div>
+                <span class="date-badge">2021–2022</span>
+              </div>
+              <div class="timeline-score-row mt-3">
+                <span class="score-pill">
+                  <i class="bi bi-check-circle-fill me-1" aria-hidden="true"></i>SSLC: 90%
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section-pad section-alt">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="section-header reveal">
+          <span class="section-kicker">Core Competencies</span>
+          <h2 class="section-title">Technical Skills</h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Programming Languages -->
+          <div class="col-md-6 col-xl-3 reveal">
+            <div class="skill-category-card glass-card h-100">
+              <div class="skill-card-top">
+                <div class="skill-cat-icon"><i class="bi bi-code-square" aria-hidden="true"></i></div>
+                <h3 class="skill-cat-title">Programming Languages</h3>
+              </div>
+
+              <div class="skill-list">
+                <div class="skill-row">
+                  <div class="skill-row-header">
+                    <span class="skill-name"><i class="fa-brands fa-java me-2" aria-hidden="true"></i>Java</span>
+                    <span class="skill-tag">OOPS &amp; Core</span>
+                  </div>
+                  <div class="skill-indicator" aria-hidden="true">
+                    <span class="skill-indicator-bar"></span>
+                  </div>
+                </div>
+
+                <div class="skill-row">
+                  <div class="skill-row-header">
+                    <span class="skill-name"><span class="mini-code-icon me-2" aria-hidden="true">C++</span>C++</span>
+                    <span class="skill-tag">DSA</span>
+                  </div>
+                  <div class="skill-indicator" aria-hidden="true">
+                    <span class="skill-indicator-bar"></span>
+                  </div>
+                </div>
+
+                <div class="skill-row">
+                  <div class="skill-row-header">
+                    <span class="skill-name"><span class="mini-code-icon me-2" aria-hidden="true">C</span>C</span>
+                    <span class="skill-tag">Foundations</span>
+                  </div>
+                  <div class="skill-indicator" aria-hidden="true">
+                    <span class="skill-indicator-bar"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="col-md-6 col-xl-3 reveal">
+            <div class="skill-category-card glass-card h-100">
+              <div class="skill-card-top">
+                <div class="skill-cat-icon"><i class="bi bi-database-fill" aria-hidden="true"></i></div>
+                <h3 class="skill-cat-title">Database</h3>
+              </div>
+
+              <div class="skill-list">
+                <div class="skill-row">
+                  <div class="skill-row-header">
+                    <span class="skill-name"><i class="fa-solid fa-database me-2" aria-hidden="true"></i>SQL</span>
+                    <span class="skill-tag">Relational Queries</span>
+                  </div>
+                  <div class="skill-indicator" aria-hidden="true">
+                    <span class="skill-indicator-bar"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Development Tools -->
+          <div class="col-md-6 col-xl-3 reveal">
+            <div class="skill-category-card glass-card h-100">
+              <div class="skill-card-top">
+                <div class="skill-cat-icon"><i class="bi bi-tools" aria-hidden="true"></i></div>
+                <h3 class="skill-cat-title">Development Tools</h3>
+              </div>
+
+              <div class="skill-list">
+                <div class="skill-row">
+                  <div class="skill-row-header">
+                    <span class="skill-name"><i class="fa-brands fa-git-alt me-2" aria-hidden="true"></i>Git</span>
+                    <span class="skill-tag">Version Control</span>
+                  </div>
+                  <div class="skill-indicator" aria-hidden="true">
+                    <span class="skill-indicator-bar"></span>
+                  </div>
+                </div>
+
+                <div class="skill-row">
+                  <div class="skill-row-header">
+                    <span class="skill-name"><i class="fa-brands fa-github me-2" aria-hidden="true"></i>GitHub</span>
+                    <span class="skill-tag">Collaboration</span>
+                  </div>
+                  <div class="skill-indicator" aria-hidden="true">
+                    <span class="skill-indicator-bar"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Core Concepts -->
+          <div class="col-md-6 col-xl-3 reveal">
+            <div class="skill-category-card glass-card h-100">
+              <div class="skill-card-top">
+                <div class="skill-cat-icon"><i class="bi bi-diagram-3-fill" aria-hidden="true"></i></div>
+                <h3 class="skill-cat-title">Core Concepts</h3>
+              </div>
+
+              <div class="skill-list">
+                <div class="skill-row">
+                  <div class="skill-row-header">
+                    <span class="skill-name"><i class="bi bi-cpu me-2" aria-hidden="true"></i>Data Structures</span>
+                    <span class="skill-tag">Problem Solving</span>
+                  </div>
+                  <div class="skill-indicator" aria-hidden="true">
+                    <span class="skill-indicator-bar"></span>
+                  </div>
+                </div>
+
+                <div class="skill-row">
+                  <div class="skill-row-header">
+                    <span class="skill-name"><i class="bi bi-boxes me-2" aria-hidden="true"></i>OOPS</span>
+                    <span class="skill-tag">Design Principles</span>
+                  </div>
+                  <div class="skill-indicator" aria-hidden="true">
+                    <span class="skill-indicator-bar"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-pad">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="section-header reveal">
+          <span class="section-kicker">Industry Exposure</span>
+          <h2 class="section-title">Professional Experience</h2>
+        </div>
+
+        <div class="experience-card glass-card reveal">
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-4">
+              <div class="exp-meta">
+                <div class="exp-badge mb-3">
+                  <i class="bi bi-building-check me-2" aria-hidden="true"></i>Internship
+                </div>
+                <h3 class="exp-company">TARCIN ROBOTIC LLP</h3>
+                <p class="exp-role mb-2">Full Stack Developer Intern</p>
+                <p class="exp-duration mb-3">
+                  <i class="bi bi-calendar3 me-2" aria-hidden="true"></i>June 2026 – July 2026
+                </p>
+                <div class="tech-pill-group">
+                  <span class="tech-pill">MongoDB</span>
+                  <span class="tech-pill">Express.js</span>
+                  <span class="tech-pill">React.js</span>
+                  <span class="tech-pill">Node.js</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-8">
+              <div class="exp-details">
+                <h4 class="exp-subheading">Key Contributions &amp; Responsibilities</h4>
+                <ul class="feature-list mb-0">
+                  <li>
+                    <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                    <span>Developed a full-stack college event management application.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                    <span>Worked with MongoDB, Express.js, React.js and Node.js.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                    <span>Implemented event creation, registration, participant management, authentication and event tracking.</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                    <span>Improved the efficiency of manual event management processes.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-pad section-alt">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="section-header reveal">
+          <span class="section-kicker">Featured Work</span>
+          <h2 class="section-title">Projects</h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project 1: ECommerceSystem -->
+          <div class="col-lg-6 reveal">
+            <article class="project-card glass-card h-100">
+              <div class="project-card-header">
+                <div class="project-icon">
+                  <i class="bi bi-cart-check-fill" aria-hidden="true"></i>
+                </div>
+                <span class="date-badge">November 2025</span>
+              </div>
+
+              <h3 class="project-title">ECommerceSystem</h3>
+              <p class="project-description">
+                Developed a console-based e-commerce application designed with clean object-oriented principles and extensible discount architecture.
+              </p>
+
+              <div class="tech-pill-group mb-3">
+                <span class="tech-pill">Java</span>
+                <span class="tech-pill">OOPS</span>
+              </div>
+
+              <h4 class="project-features-heading">Key Features</h4>
+              <ul class="feature-list">
+                <li>
+                  <i class="bi bi-caret-right-fill" aria-hidden="true"></i>
+                  <span>Implemented product browsing and category-based searching.</span>
+                </li>
+                <li>
+                  <i class="bi bi-caret-right-fill" aria-hidden="true"></i>
+                  <span>Built shopping cart management.</span>
+                </li>
+                <li>
+                  <i class="bi bi-caret-right-fill" aria-hidden="true"></i>
+                  <span>Implemented discount logic using the Strategy Design Pattern.</span>
+                </li>
+                <li>
+                  <i class="bi bi-caret-right-fill" aria-hidden="true"></i>
+                  <span>Used CSV files to maintain purchase history.</span>
+                </li>
+              </ul>
+
+              <div class="project-footer mt-auto pt-3">
+                <a
+                  href="https://github.com/sripradeep-450"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-github-link"
+                >
+                  <i class="fa-brands fa-github me-2" aria-hidden="true"></i>
+                  <span>GitHub Repository</span>
+                  <i class="bi bi-box-arrow-up-right ms-2" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2: CareCompanion -->
+          <div class="col-lg-6 reveal">
+            <article class="project-card glass-card h-100">
+              <div class="project-card-header">
+                <div class="project-icon project-icon-violet">
+                  <i class="bi bi-heart-pulse-fill" aria-hidden="true"></i>
+                </div>
+                <span class="date-badge">March 2026</span>
+              </div>
+
+              <h3 class="project-title">CareCompanion</h3>
+              <p class="project-description">
+                Developed an AI-assisted dementia care application focused on daily routine support, cognitive engagement, and memory recall.
+              </p>
+
+              <div class="tech-pill-group mb-3">
+                <span class="tech-pill">Flutter</span>
+                <span class="tech-pill">Express.js</span>
+                <span class="tech-pill">Node.js</span>
+              </div>
+
+              <h4 class="project-features-heading">Key Features</h4>
+              <ul class="feature-list">
+                <li>
+                  <i class="bi bi-caret-right-fill" aria-hidden="true"></i>
+                  <span>Implemented personalized reminders for medication and daily activities.</span>
+                </li>
+                <li>
+                  <i class="bi bi-caret-right-fill" aria-hidden="true"></i>
+                  <span>Designed interactive cognitive games.</span>
+                </li>
+                <li>
+                  <i class="bi bi-caret-right-fill" aria-hidden="true"></i>
+                  <span>Developed a photo-based reminiscence module to support memory recall and recognition.</span>
+                </li>
+              </ul>
+
+              <div class="project-footer mt-auto pt-3">
+                <a
+                  href="https://github.com/sripradeep-450"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-github-link"
+                >
+                  <i class="fa-brands fa-github me-2" aria-hidden="true"></i>
+                  <span>GitHub Repository</span>
+                  <i class="bi bi-box-arrow-up-right ms-2" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Hackathons Section -->
+    <section id="achievements" class="section-pad">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="section-header reveal">
+          <span class="section-kicker">Recognition &amp; Competitions</span>
+          <h2 class="section-title">Achievements &amp; Hackathons</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="achievement-card glass-card h-100">
+              <div class="achievement-top">
+                <span class="achievement-icon"><i class="bi bi-trophy-fill" aria-hidden="true"></i></span>
+                <span class="achievement-tag">State-Level Sports</span>
+              </div>
+              <h3 class="achievement-title">CM Trophy 2025 – SDAT</h3>
+              <p class="achievement-desc mb-0">
+                Runner-up in Table Tennis Doubles at the state-level tournament.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="achievement-card glass-card h-100">
+              <div class="achievement-top">
+                <span class="achievement-icon achievement-icon-violet"><i class="bi bi-lightning-charge-fill" aria-hidden="true"></i></span>
+                <span class="achievement-tag">36-Hour Hackathon</span>
+              </div>
+              <h3 class="achievement-title">IDS 36-Hour PromptWar Hackathon – Google Developer Groups</h3>
+              <p class="achievement-desc mb-0">
+                Built AI-driven solutions for the Clean Madurai initiative.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="achievement-card glass-card h-100">
+              <div class="achievement-top">
+                <span class="achievement-icon"><i class="bi bi-globe2" aria-hidden="true"></i></span>
+                <span class="achievement-tag">72-Hour Hackathon</span>
+              </div>
+              <h3 class="achievement-title">KRUU GRASP 2026 Hackathon – ASME</h3>
+              <p class="achievement-desc mb-0">
+                Participated in a 72-hour online collaborative hackathon.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section-pad section-alt">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="section-header reveal">
+          <span class="section-kicker">Verified Learning</span>
+          <h2 class="section-title">Certifications</h2>
+        </div>
+
+        <div class="row g-3 g-md-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="cert-card glass-card h-100">
+              <div class="cert-icon" aria-hidden="true">
+                <i class="bi bi-patch-check-fill"></i>
+              </div>
+              <div>
+                <h3 class="cert-title">HTML, CSS, JavaScript</h3>
+                <p class="cert-issuer mb-0">Infosys Springboard</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="cert-card glass-card h-100">
+              <div class="cert-icon cert-icon-violet" aria-hidden="true">
+                <i class="bi bi-cloud-check-fill"></i>
+              </div>
+              <div>
+                <h3 class="cert-title">NPTEL Cloud Computing</h3>
+                <p class="cert-issuer mb-0">IIT Kharagpur</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="cert-card glass-card h-100">
+              <div class="cert-icon" aria-hidden="true">
+                <i class="bi bi-award-fill"></i>
+              </div>
+              <div>
+                <h3 class="cert-title">Life Skills (Jeevan Kaushal) 2.0</h3>
+                <p class="cert-issuer mb-0">Wadhwani Foundation</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership & Activities Section -->
+    <section id="leadership" class="section-pad">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="section-header reveal">
+          <span class="section-kicker">Beyond Academics</span>
+          <h2 class="section-title">Leadership &amp; Activities</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 reveal">
+            <div class="activity-card glass-card h-100">
+              <div class="activity-icon"><i class="bi bi-people-fill" aria-hidden="true"></i></div>
+              <h3 class="activity-title">Sports Organizer</h3>
+              <p class="activity-desc mb-0">
+                Coordinated inter-department sports matches and alumni events.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4 reveal">
+            <div class="activity-card glass-card h-100">
+              <div class="activity-icon activity-icon-violet"><i class="fa-solid fa-table-tennis-paddle-ball" aria-hidden="true"></i></div>
+              <h3 class="activity-title">Table Tennis Player</h3>
+              <p class="activity-desc mb-0">
+                Regularly participate in training sessions and competitions.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4 reveal">
+            <div class="activity-card glass-card h-100">
+              <div class="activity-icon"><i class="bi bi-terminal-fill" aria-hidden="true"></i></div>
+              <h3 class="activity-title">Technical Events</h3>
+              <p class="activity-desc mb-0">
+                Participated in coding competitions, hackathons and technical events.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-pad section-alt">
+      <div class="container-xxl px-3 px-md-4">
+        <div class="section-header reveal">
+          <span class="section-kicker">Get In Touch</span>
+          <h2 class="section-title">Contact</h2>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Contact Details -->
+          <div class="col-lg-5 reveal">
+            <div class="glass-card h-100 p-4 d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="card-heading mb-2">Let's Connect</h3>
+                <p class="body-copy mb-4">
+                  Open to software developer internships, campus placement opportunities, and technical collaborations.
+                </p>
+
+                <div class="contact-info-list">
+                  <a href="mailto:sripradeep48xk@gmail.com" class="contact-info-item">
+                    <span class="contact-info-icon"><i class="bi bi-envelope-fill" aria-hidden="true"></i></span>
+                    <span>
+                      <span class="contact-info-label">Email</span>
+                      <span class="contact-info-value">sripradeep48xk@gmail.com</span>
+                    </span>
+                  </a>
+
+                  <a href="tel:+918778365791" class="contact-info-item">
+                    <span class="contact-info-icon"><i class="bi bi-telephone-fill" aria-hidden="true"></i></span>
+                    <span>
+                      <span class="contact-info-label">Phone</span>
+                      <span class="contact-info-value">+91 8778365791</span>
+                    </span>
+                  </a>
+
+                  <div class="contact-info-item">
+                    <span class="contact-info-icon"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i></span>
+                    <span>
+                      <span class="contact-info-label">Location</span>
+                      <span class="contact-info-value">Madurai, Tamil Nadu, India</span>
+                    </span>
+                  </div>
+
+                  <a
+                    href="https://github.com/sripradeep-450"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-info-item"
+                  >
+                    <span class="contact-info-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                    <span>
+                      <span class="contact-info-label">GitHub</span>
+                      <span class="contact-info-value">github.com/sripradeep-450</span>
+                    </span>
+                  </a>
+
+                  <a
+                    href="https://linkedin.com/in/sri-pradeep-k-s-3264b0388"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-info-item"
+                  >
+                    <span class="contact-info-icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+                    <span>
+                      <span class="contact-info-label">LinkedIn</span>
+                      <span class="contact-info-value">linkedin.com/in/sri-pradeep-k-s-3264b0388</span>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="col-lg-7 reveal">
+            <div class="glass-card h-100 p-4 p-md-5">
+              <h3 class="card-heading mb-2">Send a Message</h3>
+              <p class="form-note mb-4">
+                Client-side validation is active. Because this is a static portfolio without a backend server, submitting validates your message and lets you open it directly in your email client.
+              </p>
+
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label">Name</label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      id="contactName"
+                      name="name"
+                      placeholder="Your full name"
+                      required
+                    />
+                    <div class="invalid-feedback" id="nameError">Please enter your name (at least 2 characters).</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control custom-input"
+                      id="contactEmail"
+                      name="email"
+                      placeholder="you@example.com"
+                      required
+                    />
+                    <div class="invalid-feedback" id="emailError">Please enter a valid email address.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="contactSubject" class="form-label">Subject</label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      id="contactSubject"
+                      name="subject"
+                      placeholder="Internship opportunity, interview, or collaboration"
+                      required
+                    />
+                    <div class="invalid-feedback" id="subjectError">Please enter a subject (at least 3 characters).</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="contactMessage" class="form-label">Message</label>
+                    <textarea
+                      class="form-control custom-input"
+                      id="contactMessage"
+                      name="message"
+                      rows="4"
+                      placeholder="Write your message here..."
+                      required
+                    ></textarea>
+                    <div class="invalid-feedback" id="messageError">Please enter a message (at least 10 characters).</div>
+                  </div>
+
+                  <div class="col-12 pt-2 d-flex flex-wrap align-items-center gap-3">
+                    <button type="submit" class="btn btn-primary-gradient">
+                      <i class="bi bi-check2-square me-2" aria-hidden="true"></i>
+                      <span>Validate &amp; Prepare Email</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div id="formFeedback" class="form-feedback mt-3 d-none" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container-xxl px-3 px-md-4">
+      <div class="footer-content d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+        <div class="text-center text-md-start">
+          <p class="footer-name mb-0">Sri Pradeep K S</p>
+          <p class="footer-role mb-0">Aspiring Software Developer</p>
+        </div>
+
+        <div class="footer-socials d-flex align-items-center gap-2">
+          <a
+            href="https://github.com/sripradeep-450"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social-btn"
+            aria-label="GitHub"
+          >
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://linkedin.com/in/sri-pradeep-k-s-3264b0388"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-social-btn"
+            aria-label="LinkedIn"
+          >
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a
+            href="mailto:sripradeep48xk@gmail.com"
+            class="footer-social-btn"
+            aria-label="Email"
+          >
+            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+          </a>
+          <a
+            href="tel:+918778365791"
+            class="footer-social-btn"
+            aria-label="Phone"
+          >
+            <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <p class="footer-copy mb-0 text-center text-md-end">
+          &copy; <span id="currentYear">2026</span> Sri Pradeep K S. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    id="backToTop"
+    class="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
